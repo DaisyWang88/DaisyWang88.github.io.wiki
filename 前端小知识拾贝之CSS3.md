@@ -110,13 +110,13 @@ HTML中的每一元素都是在其他元素的前面或者后面,这就是所谓
 
 | Position |   Description   |  CSS     |
 |:----------:|:---------------:|:-----------:|
-|1(bottom)| The element forming the stacking context | **z-index: &lt;integer&gt;** |
-| 2 | Child elements with negative stack levels | ** z-index: &lt;negative integer&gt;<br>position: relative &#124; absolute &#124; fixed  **|
-| 3 | In-flow, non-inline, non-positioned child elements| ** display: &#47;&#42; not inline &#42;&#47; <br>position: static **|
-| 4 | Non-positioned floating child elements| ** float: left &#124; right <br>position: static **|
-| 5 |In-flow inline, non-positioned child elements | ** display: &#47;&#42; inline &#42;&#47; <br>position: static **|
-| 6 | Child elements with stacking level of 0| ** z-index: auto &#124; 0 <br>position: relative &#124; absolute &#124; fixed **|
-| 7(top) | Child elements with positive stack levels| ** z-index: &lt;positive integer&gt; <br>position: relative &#124; absolute &#124; fixed **|  
+|1(bottom)| The element forming the stacking context | z-index: &lt;integer&gt;|
+| 2 | Child elements with negative stack levels |  z-index: &lt;negative integer&gt;<br>position: relative &#124; absolute &#124; fixed  |
+| 3 | In-flow, non-inline, non-positioned child elements|  display: &#47;&#42; not inline &#42;&#47; <br>position: static |
+| 4 | Non-positioned floating child elements|  float: left &#124; right <br>position: static |
+| 5 |In-flow inline, non-positioned child elements | display: &#47;&#42; inline &#42;&#47; <br>position: static |
+| 6 | Child elements with stacking level of 0|  z-index: auto &#124; 0 <br>position: relative &#124; absolute &#124; fixed |
+| 7(top) | Child elements with positive stack levels|  z-index: &lt;positive integer&gt; <br>position: relative &#124; absolute &#124; fixed |  
 
  
 
