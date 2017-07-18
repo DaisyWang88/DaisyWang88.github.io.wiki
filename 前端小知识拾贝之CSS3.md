@@ -127,7 +127,8 @@ HTML中的每一元素都是在其他元素的前面或者后面,这就是所谓
 * 元素的width/height设置为百分比是相对于父元素的宽高的百分比来计算。
 
 * 元素的padding/margin设置为百分比全部是相对于父元素的**宽度**来计算。
-```<style>
+```
+<style>
     .box {
         width: 800px;
         height: 500px;
